@@ -1,0 +1,34 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "Rove: Ride Booking",
+        "subtitle": "Request a car and track trips",
+        "description": "Rove makes getting around feel simple. Open the app, type where you're headed, and request a ride in a few taps.\n\nSee your trip take shape. Once you request a car, the app shows you the search for your driver and keeps your current ride in one place.\n\nWant to say thanks? Add a tip when your trip is done.\n\nYour history stays organized. The Activity tab lists the rides you've taken, so you can look back whenever you like. Recent destinations are one tap away when you open the app.\n\nDriving instead? The Drive tab shows what you've earned today and the trips you've completed.\n\nPlease note: ride requests in this version are a demo. No real car is sent and nothing is charged.",
+        "keywords": [
+          "taxi",
+          "driver",
+          "transport",
+          "commute",
+          "pickup",
+          "travel",
+          "destination",
+          "earnings",
+          "tip",
+          "city"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "Rove: Ride Booking",
+        "shortDescription": "Request a ride, follow your trip, and review past rides in one simple app.",
+        "fullDescription": "Rove is a ride booking app designed to make getting from place to place straightforward. Start on the home screen, where a single question, \"Where to?\", is all it takes to begin. Your recent destinations appear right below, so repeat trips take just a tap.\n\nRequest a ride\nEnter a destination, choose a car, and send your request. The trip screen then shows the search for your driver while you wait. If nothing is underway, you will see a clear message instead of a confusing blank page.\n\nTip your driver\nWhen the trip wraps up, you can add a tip right from the same screen.\n\nKeep track of your trips\nThe Activity tab collects the rides you have taken, giving you an easy history to look back on. It also includes example rides so you can see how the list will look, and you can clear them whenever you want.\n\nDrive mode\nIf you are on the other side of the trip, the Drive tab gives you a quick look at what you earned today and the trips you completed.\n\nA note on this version\nRide requests are a demo. No real car is sent and nothing is charged, which makes it a safe way to explore how booking, tracking, and tipping work.\n\nThe interface is clean and responsive, with smooth animations and haptic feedback that make each tap feel polished. Download it to try a simpler way to plan your trips."
+      }
+    }
+  }
+}
