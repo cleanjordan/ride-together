@@ -1,4 +1,4 @@
-import { Switch, Text, View } from "react-native";
+import { Platform, Switch, Text, View } from "react-native";
 
 import { useThemeColors } from "@/lib/theme";
 
@@ -18,6 +18,8 @@ export function Toggle({ label, detail, value, onChange, disabled, tint }: Toggl
         onValueChange={onChange}
         disabled={disabled}
         trackColor={{ true: tint ?? c.primary }}
+        // react-native-web draws the on thumb teal unless told otherwise.
+        {...(Platform.OS === "web" ? { activeThumbColor: c.primaryForeground } : null)}
       />
     </View>
   );

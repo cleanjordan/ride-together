@@ -17,7 +17,7 @@ import { platformStackOptions } from "../components/native/stackOptions";
 import { OSBridge } from "../components/os/OSBridge";
 import { ExpandHost } from "../components/ui/ExpandCard";
 import { ReduceMotionSync, useEntranceReady } from "../lib/motion";
-import { navigationThemes, useAppColorScheme } from "../lib/theme";
+import { navigationThemes, useAppColorScheme, useThemeColors } from "../lib/theme";
 import { ToastHost } from "../components/ui/Toast";
 
 // Only Quick view has a document; the phone's type check has no DOM types.
@@ -57,6 +57,17 @@ export const unstable_settings = {
 export default function RootLayout() {
   const scheme = useAppColorScheme();
   const entranceReady = useEntranceReady();
+  const colors = useThemeColors();
+  // Pushed screens keep the system's back button, in ink: the yellow is for fills, never for text on the ground.
+  const pushed = {
+    headerShown: true,
+    headerTintColor: colors.foreground,
+    headerTitleStyle: { color: colors.foreground },
+    headerShadowVisible: false,
+    headerBackButtonDisplayMode: "minimal" as const,
+    headerStyle: Platform.OS === "web" ? { backgroundColor: colors.background } : undefined,
+    contentStyle: { backgroundColor: colors.background },
+  };
 
   useLayoutEffect(() => {
     // Native applies app.json's userInterfaceStyle itself; on web nothing reads it, so seed NativeWind's store.
@@ -91,7 +102,15 @@ export default function RootLayout() {
                       headerShown: false,
                       ...platformStackOptions,
                     }}
-                  />
+                  >
+                    <Stack.Screen name="(tabs)" />
+                    <Stack.Screen name="search" options={{ ...pushed, title: "Where to?" }} />
+                    <Stack.Screen name="request" options={{ ...pushed, title: "Choose a ride" }} />
+                    <Stack.Screen
+                      name="trip"
+                      options={{ ...pushed, title: "", headerTransparent: true, headerStyle: { backgroundColor: "transparent" } }}
+                    />
+                  </Stack>
                 </ExpandHost>
                 <ToastHost />
               </ThemeProvider>

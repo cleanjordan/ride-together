@@ -13,37 +13,45 @@ export const hairline = StyleSheet.hairlineWidth;
 // Hex mirror of the RGB channels in global.css — change a token in both places.
 export const palette = {
   light: {
-    background: "#f2f2f7",
-    foreground: "#000000",
-    card: "#ffffff",
-    cardForeground: "#000000",
-    primary: "#0040dd",
-    primaryForeground: "#ffffff",
-    secondary: "#e5e5ea",
-    secondaryForeground: "#000000",
-    muted: "#e5e5ea",
-    mutedForeground: "#5c5c61",
-    destructive: "#d70015",
+    background: "#ffffff",
+    foreground: "#14161a",
+    card: "#f4f4f5",
+    cardForeground: "#14161a",
+    primary: "#ffc61a",
+    primaryForeground: "#14161a",
+    secondary: "#ededee",
+    secondaryForeground: "#14161a",
+    muted: "#ededee",
+    mutedForeground: "#5d6066",
+    destructive: "#c8102e",
     destructiveForeground: "#ffffff",
-    border: "#e7e7e8",
-    input: "#e5e5ea",
+    border: "#e3e3e5",
+    input: "#ededee",
   },
   dark: {
-    background: "#000000",
-    foreground: "#ffffff",
-    card: "#1c1c1e",
-    cardForeground: "#ffffff",
-    primary: "#409cff",
-    primaryForeground: "#000000",
-    secondary: "#2c2c2e",
-    secondaryForeground: "#ffffff",
-    muted: "#2c2c2e",
-    mutedForeground: "#98989d",
-    destructive: "#ff453a",
-    destructiveForeground: "#000000",
-    border: "#38383a",
-    input: "#2c2c2e",
+    background: "#101216",
+    foreground: "#f5f5f6",
+    card: "#1b1e24",
+    cardForeground: "#f5f5f6",
+    primary: "#ffc61a",
+    primaryForeground: "#14161a",
+    secondary: "#262a31",
+    secondaryForeground: "#f5f5f6",
+    muted: "#262a31",
+    mutedForeground: "#a0a4ad",
+    destructive: "#ff5a4f",
+    destructiveForeground: "#14161a",
+    border: "#2c3038",
+    input: "#262a31",
   },
+} as const;
+
+// Rove's idea: the cab's yellow marks the way (the route, the chosen ride, the next action); everything else is
+// asphalt ink on a plain ground. Motion verb: glide.
+// Depth for what floats over the map or the content: a soft, low shadow of the ink in light, a pale top edge in dark.
+export const depth = {
+  light: { boxShadow: "0 -6px 18px rgba(20, 22, 26, 0.10)" },
+  dark: { boxShadow: "0 -1px 0 rgba(255, 255, 255, 0.10)" },
 } as const;
 
 export type ColorScheme = keyof typeof palette;
